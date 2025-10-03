@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Organizador de Arquivos por Extens�o 
-=======
 # 📝 Organizador de Arquivos por Extensão
 
 Este projeto é um script em Python que automatiza a organização de arquivos em pastas separadas por extensão e cria um backup compactado da organização.
@@ -20,4 +17,3 @@ Este projeto é um script em Python que automatiza a organização de arquivos e
 - Python 3
 - pathlib
 - shutil
->>>>>>> de793a44ec5905b6d9a8eb4a6dc011cd80c3c63f
